@@ -1,0 +1,10 @@
+C:\Users\Anton\source\repos\Fundamentos de Base de Datos\SQL Server - Basic Operations in CSharp\SQL Server - Basic Operations in CSharp\bin\Debug\SQL Server - Basic Operations in CSharp.exe.config
+C:\Users\Anton\source\repos\Fundamentos de Base de Datos\SQL Server - Basic Operations in CSharp\SQL Server - Basic Operations in CSharp\bin\Debug\SQL Server - Basic Operations in CSharp.exe
+C:\Users\Anton\source\repos\Fundamentos de Base de Datos\SQL Server - Basic Operations in CSharp\SQL Server - Basic Operations in CSharp\bin\Debug\SQL Server - Basic Operations in CSharp.pdb
+C:\Users\Anton\source\repos\Fundamentos de Base de Datos\SQL Server - Basic Operations in CSharp\SQL Server - Basic Operations in CSharp\obj\Debug\SQL Server - Basic Operations in CSharp.csprojAssemblyReference.cache
+C:\Users\Anton\source\repos\Fundamentos de Base de Datos\SQL Server - Basic Operations in CSharp\SQL Server - Basic Operations in CSharp\obj\Debug\SQL_Server___Basic_Operations_in_CSharp.Properties.Resources.resources
+C:\Users\Anton\source\repos\Fundamentos de Base de Datos\SQL Server - Basic Operations in CSharp\SQL Server - Basic Operations in CSharp\obj\Debug\SQL Server - Basic Operations in CSharp.csproj.GenerateResource.cache
+C:\Users\Anton\source\repos\Fundamentos de Base de Datos\SQL Server - Basic Operations in CSharp\SQL Server - Basic Operations in CSharp\obj\Debug\SQL Server - Basic Operations in CSharp.exe
+C:\Users\Anton\source\repos\Fundamentos de Base de Datos\SQL Server - Basic Operations in CSharp\SQL Server - Basic Operations in CSharp\obj\Debug\SQL Server - Basic Operations in CSharp.pdb
+C:\Users\Anton\source\repos\Fundamentos de Base de Datos\SQL Server - Basic Operations in CSharp\SQL Server - Basic Operations in CSharp\obj\Debug\SQL_Server___Basic_Operations_in_CSharp.formDatabaseManagement.resources
+C:\Users\Anton\source\repos\Fundamentos de Base de Datos\SQL Server - Basic Operations in CSharp\SQL Server - Basic Operations in CSharp\obj\Debug\SQL Server - Basic Operations in CSharp.csproj.CoreCompileInputs.cache
